@@ -228,3 +228,11 @@ To run tests, you'll need to install [bats 0.4.0](https://github.com/sstephenson
 
     make test
 
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
